@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.exe
+game.exe
+
+# SFML runtime (copy locally when needed; full SDK may stay in repo)
+# Uncomment if you prefer not to track bundled DLLs:
+# *.dll
+
+# IDE / OS
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini
